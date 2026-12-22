@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reka Sri weds Sri Hari Sankar</title>
+<title>Sri Hari Sankar weds Reka Sri</title>
 <meta name="claude:search" content="An animated bilingual English and Tamil wedding invitation website. Guests walk through a carved temple arch into a painted parallax scene of the Solaimalai hills and temple at dawn, then scroll past the couple, a countdown on a kolam, the muhurtham details, venues with directions and a WhatsApp RSVP. Watercolour style in cream, temple gold and maroon, like a digital South Indian wedding e-invite or save-the-date site.">
-<meta name="description" content="Reka Sri & Sri Hari Sankar · Wedding Wednesday 10 February 2027, Sri Solaimalai Murugan Temple, Madurai · Reception Thursday 11 February evening, Marunthukottai, Kanyakumari">
-<meta property="og:title" content="Reka Sri & Sri Hari Sankar are getting married">
+<meta name="description" content="Sri Hari Sankar & Reka Sri · Wedding Wednesday 10 February 2027, Sri Solaimalai Murugan Temple, Madurai · Reception Thursday 11 February evening, Marunthukottai, Kanyakumari">
+<meta property="og:title" content="Sri Hari Sankar & Reka Sri are getting married">
 <meta property="og:description" content="Wedding · Wed 10 Feb 2027, Sri Solaimalai Murugan Temple, Madurai · Reception · Thu 11 Feb evening, Marunthukottai">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sriharisankararts.github.io/wedding/">
 <meta property="og:image" content="https://sriharisankararts.github.io/wedding/og-image.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Reka Sri &amp; Sri Hari Sankar · 10 February 2027 · Madurai">
+<meta property="og:image:alt" content="Sri Hari Sankar &amp; Reka Sri · 10 February 2027 · Madurai">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#7a1f2b">
@@ -72,7 +72,7 @@ section{position:relative;padding:72px 18px}
       <div class="dear"><span class="en">Dear</span><span class="ta">அன்புடையீர்</span></div>
       <div id="gname"><span class="en">Family &amp; Friends</span><span class="ta">சுற்றமும் நட்பும்</span></div>
       <p class="inv"><span class="en">you are invited to the wedding of</span><span class="ta">திருமணத்திற்கு அன்புடன் அழைக்கிறோம்</span></p>
-      <div class="nm">Reka Sri<span class="amp">&amp;</span>Sri Hari Sankar</div>
+      <div class="nm">Sri Hari Sankar<span class="amp">&amp;</span>Reka Sri</div>
       <button class="btn solid" id="openBtn"><span class="en">Open invitation</span><span class="ta">அழைப்பிதழைத் திறக்க</span></button>
     </div>
   </div>
@@ -135,7 +135,7 @@ body.pre .lot{transform:translateY(100%)}body.pre #names{opacity:0;transform:tra
   <img class="edge lot r" src="a/lotus_r.webp" alt="">
   <div id="names">
     <div class="tog"><span class="en">Together with their families</span><span class="ta">இரு குடும்பத்தாரின் ஆசியுடன்</span></div>
-    <h1><span class="en">Reka Sri<span class="amp">&amp;</span>Sri Hari Sankar</span><span class="ta">ரேகாஸ்ரீ<br>&amp;<br>ஸ்ரீ ஹரி சங்கர்</span></h1>
+    <h1><span class="en">Sri Hari Sankar<span class="amp">&amp;</span>Reka Sri</span><span class="ta">ஸ்ரீ ஹரி சங்கர்<br>&amp;<br>ரேகாஸ்ரீ</span></h1>
     <div class="date"><span class="en">Wednesday · 10 February 2027</span><span class="ta">10.02.2027 · புதன்கிழமை</span></div>
   </div>
   <div class="scrollcue"><span class="en">Scroll to see more</span><span class="ta">கீழே உருட்டவும்</span></div>
@@ -156,6 +156,15 @@ html[lang=ta] .who h3{font:700 clamp(24px,10cqi,34px)/1.3 Arima,serif;white-spac
 .who .deg{color:var(--gold);font-weight:600;font-size:15px}
 .who p{margin:10px 0 0;font-size:17px}
 @media(min-width:860px){.cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr)}}
+@media(max-width:859px){
+  .cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch}
+  .cgrid>img{grid-column:1/-1;order:-1;width:min(70vw,320px)}
+  .who{padding:18px 10px;border-radius:18px}
+  .who .role{font-size:13px}.who .deg{font-size:13px}
+  .who p{font-size:14px;line-height:1.45}
+  .who h3{font-size:min(40px,calc(100cqi / 6.6))}
+  html[lang=ta] .who h3{font-size:clamp(17px,11cqi,24px)}
+}
 </style>
 <img class="toran" src="a/toran.webp" alt="">
 <section id="couple"><div class="wrap">
@@ -409,9 +418,9 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 
 /* calendar */
-const cal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Wedding of Reka Sri & Sri Hari Sankar')+'&dates=20270210T033000Z/20270210T050000Z&details='+encodeURIComponent('Muhurtham 9:00–10:30 AM, followed by the wedding feast at Sri Kallazhagar Mahal, Kottai Vasal, Azhagar Kovil.')+'&location='+encodeURIComponent('Sri Solaimalai Murugan Temple, Azhagar Malai, Madurai');
+const cal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Wedding of Sri Hari Sankar & Reka Sri')+'&dates=20270210T033000Z/20270210T050000Z&details='+encodeURIComponent('Muhurtham 9:00–10:30 AM, followed by the wedding feast at Sri Kallazhagar Mahal, Kottai Vasal, Azhagar Kovil.')+'&location='+encodeURIComponent('Sri Solaimalai Murugan Temple, Azhagar Malai, Madurai');
 document.querySelectorAll('.cal').forEach(a=>a.href=cal);
-$('cal2').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Reception · Reka Sri & Sri Hari Sankar')+'&dates=20270211/20270212&details='+encodeURIComponent('Evening reception at the groom\'s home. Directions: https://maps.app.goo.gl/rurmFBiUjXaHdHp6A')+'&location='+encodeURIComponent('Marunthukottai, near Amirtha School entrance, Kanyakumari District');
+$('cal2').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Reception · Sri Hari Sankar & Reka Sri')+'&dates=20270211/20270212&details='+encodeURIComponent('Evening reception at the groom\'s home. Directions: https://maps.app.goo.gl/rurmFBiUjXaHdHp6A')+'&location='+encodeURIComponent('Marunthukottai, near Amirtha School entrance, Kanyakumari District');
 
 /* countdown */
 const T=Date.UTC(2027,1,10,3,30),pad=n=>String(n).padStart(2,'0');let cdT;
@@ -424,9 +433,9 @@ cdT=setInterval(tick,1000);tick();
 const wa=(num,txt)=>`https://wa.me/${num}?text=${encodeURIComponent(txt)}`;
 $('rf').addEventListener('submit',e=>{e.preventDefault();
   const n=$('rn').value.trim()||'A guest',go=document.querySelector('[name=go]:checked').value,c=$('rc').value;
-  const t=go==='yes'?`Hi! ${n} here. We're joyfully attending the wedding of Reka Sri & Sri Hari Sankar on 10 Feb 2027 — ${c} of us. 🎉`:`Hi! ${n} here. Sorry we can't make it on 10 Feb 2027, but sending all our blessings to Reka Sri & Sri Hari Sankar! 💐`;
+  const t=go==='yes'?`Hi! ${n} here. We're joyfully attending the wedding of Sri Hari Sankar & Reka Sri on 10 Feb 2027 — ${c} of us. 🎉`:`Hi! ${n} here. Sorry we can't make it on 10 Feb 2027, but sending all our blessings to Sri Hari Sankar & Reka Sri! 💐`;
   window.location.href=wa(CONFIG.rsvp[document.querySelector('[name=to]:checked').value],t)});
-const shareTxt=u=>`You're invited to the wedding of Reka Sri & Sri Hari Sankar 💐\nWed, 10 Feb 2027 · Madurai\n${u}`;
+const shareTxt=u=>`You're invited to the wedding of Sri Hari Sankar & Reka Sri 💐\nWed, 10 Feb 2027 · Madurai\n${u}`;
 $('shareBtn').href=wa('',shareTxt(base()));
 
 /* personal link maker */
